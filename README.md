@@ -87,19 +87,19 @@ Create a `screenshots/` folder in this repository and upload your own captured s
 | `jenkins-pipeline.png` | CI/CD pipeline, only if used in this project |
 
 ### Docker Build
-![Docker Build](screenshots/docker-build.png)
+docker_k8s.png
 
 ### Docker Images
-![Docker Images](screenshots/docker-images.png)
+docker_k8s.png
 
 ### Kubernetes Pods
-![Kubernetes Pods](screenshots/kubernetes-pods.png)
+docker_k8s.png
 
 ### Kubernetes Services
-![Kubernetes Services](screenshots/kubernetes-services.png)
+docker_k8s_project.png
 
 ### Application Running
-![Application Running](screenshots/application-running.png)
+docker_k8s_project.png
 
 ## What I Practised
 
